@@ -1,0 +1,30 @@
+{
+  "$schema": "https://claude.ai/schemas/settings.json",
+  "version": "1.0",
+
+  "preferences": {
+    "theme": "dark",
+    "autoCompact": true,
+    "compactThreshold": 150000,
+    "defaultModel": "sonnet",
+    "planModeModel": "opus"
+  },
+
+  "permissions": {
+    "allowBash": true,
+    "allowFileWrite": true,
+    "allowFileRead": true,
+    "allowNetwork": true,
+    "requireConfirmation": {
+      "destructiveOperations": true,
+      "networkRequests": false,
+      "fileDeletes": true
+    }
+  },
+
+  "context": {
+    "maxTokens": 200000,
+    "autoSummarize": true,
+    "summarizeModel": "haiku"
+  }
+}

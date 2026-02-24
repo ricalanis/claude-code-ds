@@ -1,0 +1,46 @@
+{
+  "$schema": "https://claude.ai/schemas/settings.json",
+  "version": "1.0",
+
+  "project": {
+    "name": "datos-abiertos-mexico",
+    "description": "Análisis de datos públicos de México con arquitectura Medallion",
+    "language": "es"
+  },
+
+  "permissions": {
+    "allowedDirectories": [
+      "./data",
+      "./outputs",
+      "./notebooks",
+      "./src"
+    ],
+    "blockedPatterns": [
+      "*.env",
+      "*credentials*",
+      "*secret*"
+    ]
+  },
+
+  "agents": {
+    "directory": ".claude/agents",
+    "defaultModel": "sonnet",
+    "orchestratorModel": "opus"
+  },
+
+  "skills": {
+    "directory": ".claude/skills"
+  },
+
+  "hooks": {
+    "directory": ".claude/hooks",
+    "enabled": true
+  },
+
+  "dataPaths": {
+    "bronze": "./data/bronze",
+    "silver": "./data/silver",
+    "gold": "./data/gold",
+    "outputs": "./outputs"
+  }
+}

@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Datos grandes (considera usar Git LFS para estos)
+# data/bronze/*.csv
+# data/bronze/*.json
+# data/silver/*.parquet
+# data/gold/*.parquet
+
+# Modelos entrenados
+outputs/models/*.pkl
+outputs/models/*.joblib
+
+# Logs de hooks
+.claude/hooks/activity.log
+
+# Secrets
+*.pem
+*.key
+credentials.json
+secrets.json

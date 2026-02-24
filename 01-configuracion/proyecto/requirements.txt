@@ -1,0 +1,32 @@
+# Data Science Stack para Claude Code
+
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=14.0.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Utilidades
+requests>=2.31.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# Validación de datos (opcional)
+# great-expectations>=0.18.0
+# pandera>=0.17.0
+
+# Para scraping (si se necesita)
+beautifulsoup4>=4.12.0
+lxml>=4.9.0

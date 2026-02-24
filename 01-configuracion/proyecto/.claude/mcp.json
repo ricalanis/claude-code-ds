@@ -1,0 +1,29 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/mcp.json",
+  "version": "1.0",
+  "description": "MCPs específicos para este proyecto de Data Science",
+
+  "mcpServers": {
+    "project-filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./data",
+        "./outputs"
+      ],
+      "description": "Acceso restringido a carpetas de datos del proyecto"
+    },
+
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sqlite",
+        "--db-path",
+        "./data/analytics.db"
+      ],
+      "description": "Base de datos SQLite para análisis (opcional)"
+    }
+  }
+}
